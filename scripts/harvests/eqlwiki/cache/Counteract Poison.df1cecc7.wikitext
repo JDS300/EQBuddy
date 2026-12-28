@@ -20,6 +20,9 @@
 </li><li> {{:10 Dose Ethira's Poison Antidote}}
 </li><li> {{:Earring of Cleansing}}
 </li><li> {{:Potion of Poison Warding}}
+</li><li> {{:Potion of Prince's Root}}
+</li><li> {{:5 Dose Ethira's Poison Antidote}}
+</li><li> {{:Iron Cudgel of the Hierophant}}
 </li></ul>
 
 | slots = 

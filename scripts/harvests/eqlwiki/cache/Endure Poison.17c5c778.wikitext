@@ -1,5 +1,5 @@
 {{Classic Era}}
-{{Spellpage|
+{{Spellpagesmart|
 
 | spellname = Endure Poison
 | spellicon = 61
@@ -15,6 +15,13 @@
 * [[Druid]] - Level 19
 * [[Shaman]] - Level 11
 * [[Beastlord]] - Level 18
+
+| items_with_effect = 
+
+<ul><li>  {{:Swamp Leather Leggings}}
+</li><li> {{:Swamp Leather Sleeves}}
+</li><li> {{:Boots of Wrath}}
+</li></ul>
 
 | slots = 
 

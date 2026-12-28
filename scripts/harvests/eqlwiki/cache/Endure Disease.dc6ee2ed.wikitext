@@ -1,5 +1,5 @@
 {{Classic Era}}
-{{Spellpage|
+{{Spellpagesmart|
 
 | spellname = Endure Disease
 | spellicon = 65
@@ -17,6 +17,11 @@
 * [[Druid]] - Level 19
 * [[Shaman]] - Level 8
 * [[Necromancer]] - Level 11
+
+| items_with_effect =
+
+<ul><li> {{:Swamp Leather Boots}}
+</li></ul>
 
 | slots = 
 

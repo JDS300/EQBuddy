@@ -1,25 +1,29 @@
 # Quest harvest report
 
-- Quest Items category members: 4002
-- Pages enumerated: 916
-- Parsed: 916 (empty pages: 0)
-- With turn-in items: 596
-- Unique turn-in item names: 2263
-- Missing quest giver: 33
+- Quest Items category members: 4244
+- Pages enumerated: 943
+- Parsed: 943 (empty pages: 0)
+- With turn-in items: 619
+- Unique turn-in item names: 2391
+- Missing quest giver: 39
 - Backoff events: 0
 
 ## Quests with no turn-in items parsed (review these)
+- Acquire a Mark of Karana
 - Aenia and Behroe
 - Air Tight Box Quest
 - Ancient Dragon Tome
 - Armor Size
 - Bandit Spectacles
 - Bard Mail
+- Bard Plane of Sky Tests
 - Bard Reports
 - Bat Fur and Beetle Legs
 - Bat Fur Quest
 - Bat Wings and Snake Fangs
 - Bearskin Gloves Quest
+- Beastlord Plane of Sky Tests
+- Berserker Plane of Sky Tests
 - Beta Neutral
 - Blank Scrolls
 - Blessed Oil
@@ -29,10 +33,11 @@
 - Bloodboil Quest
 - Bone Chips Quests
 - Boysenberry Pie Quest
-- Bracers of Erollisi Quest
 - Broken Lute
 - Bug Collection
+- Burning Soul of the Pestilent
 - Burning Soul of the Pious
+- Burning Soul of the Virtuous
 - Burynai Bundt Cake
 - Bvellos' Bounty
 - Cabilis Pale Ale (Firiona Vie)
@@ -67,6 +72,7 @@
 - Errand for Tonmerk
 - Erud's Tonic Quest
 - Erudin Cures
+- Escort the Cargo Clockwork
 - Faction Quests
 - Faerie Dragon Wings
 - Fang Tooth (quest)
@@ -78,8 +84,6 @@
 - Gearheart (Quest)
 - Geozite Tool Quest
 - Gharin's Note (good)
-- Gindlin's Poison
-- Gnasher's Head
 - Gnoll Paws
 - Going Postal
 - Greenblood Tunics
@@ -163,8 +167,6 @@
 - Healing Quest
 - Herb Shop
 - Heretic Battle
-- Heretic Toy
-- Heretic's Toy
 - High Guard Battlestaff
 - Holy Armor Buff Quest
 - Hopeless Love, Part 1
@@ -189,7 +191,6 @@
 - Lionskin Gloves Quest
 - Living Dragons
 - Lizard Dolls
-- Lizard Meat No 2
 - Lizard Tails
 - Lord Grimlot's Love
 - Lupine Claw Gauntlets Quest
@@ -240,14 +241,13 @@
 - Rathmana's Traveling Offer
 - Ratskin Gloves Quest
 - Reebo's Carrots
+- Renouncing Your Faith
 - Research Aid
 - Reserve Militia
 - Rogue Errands
 - Rogue Plane of Sky Tests
-- Runescale Cloak Quest
 - Rusted Black Boxes
 - Sad Klandicar
-- Scout Blade
 - Scrap Metal Quest
 - Scroll of G'han
 - Scrolls of the Ancient Totem
@@ -262,13 +262,14 @@
 - Sir Morgan's Armor
 - Snake Fang Necklace Quest
 - Soil of Underfoot
+- Soldier's Brooch Quest
 - Solusek's Flower
 - Something is Wrrrong
 - Steel Warrior Initiation
 - Strife to the Coldain
+- Summoner Arte Quest
 - Supplies for the New Sebilisian Expedition
 - Talym Shoontar's Head
-- Tarton's Wheel
 - Taxes
 - Tayla Ironforge
 - Temple Blankets Quest
@@ -290,6 +291,7 @@
 - The First Arcane Test
 - The Loom
 - The Lost Circle
+- The Lost Snake
 - The Lottery Ticket
 - The Mudtoes
 - The Painting
@@ -304,7 +306,6 @@
 - The Vengeful Musicians
 - The Waylaid Courier
 - The Worldly Path
-- This Means Warrr
 - Tinmizer's Fabulous Compactor (Quest)
 - Tiny Savages
 - Tome of Ages
@@ -312,17 +313,20 @@
 - Tormax's Head - Dwarves
 - Toxdil's Poison
 - Tribunal Healing
+- Triumvirate Arte Quest
 - Trumpy's Head
 - Ulthork Tusks Quest
 - Unkempt Druids (Quest)
+- Unyielding Arte Quest
 - Vambraces of Avoidance Quest
 - Velious Class Armor
 - Velious Class Armor Comparisons
-- Vengeance for Frenway
 - Vkjor's Major Task
 - Wage War Upon The Coldain
 - Wall Squad Ring
 - Wenbie's Muffins
+- What Happened Here?
+- What's going on here
 - Winds of Karana
 - Wislen Mamluk's Catfish
 - Wizard Spells (Evil)
@@ -333,9 +337,14 @@
 ## Missing quest giver
 - 10th Coldain Ring Quest
 - All Positive Faction Quests
+- Bard Plane of Sky Tests
+- Beastlord Plane of Sky Tests
+- Berserker Plane of Sky Tests
 - Bone Chips Quests
 - Bread Shipment Quests
+- Burning Soul of the Pestilent
 - Burning Soul of the Pious
+- Burning Soul of the Virtuous
 - Class Race Quest List
 - Cleric Plane of Sky Tests
 - Cougarskin Boots Quest
@@ -360,6 +369,7 @@
 - Shaman Plane of Sky Tests
 - The Bread Shipment
 - The Mighty Snowfang Hero
+- Unfortunate News
 - Velious Class Armor
 - Velious Class Armor Comparisons
 - Warrior Plane of Sky Tests
